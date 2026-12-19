@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:17583a,100:226a48&height=150&section=header&text=Ambady%20S&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Embedded%20AI%20%7C%20Computer%20Vision%20%7C%20Full-Stack%20Developer&descAlignY=60&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:17583a,100:226a48&height=150&section=header&text=Ambady%20S&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Robotics%20%7C%20Embedded%20AI%20%7C%20Computer%20Vision&descAlignY=60&descSize=16" width="100%" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2EA043&center=true&vCenter=true&width=560&lines=Building+Smart+Agri-Tech+%26+Edge+AI+Systems;Raspberry+Pi+%2B+OpenCV+%2B+FastAPI+%2B+React;Turning+Field+Hardware+into+Live+Dashboards" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2EA043&center=true&vCenter=true&width=560&lines=Building+Robotics%2C+Agri-Tech+%26+Edge+AI+Systems;Raspberry+Pi+%2B+OpenCV+%2B+Motor+Control+%2B+FastAPI;Turning+Autonomous+Hardware+into+Live+Dashboards" alt="Typing SVG" />
   </a>
 
   <p>
@@ -14,6 +14,7 @@
 ---
 
 ### 🚀 About Me
+- 🤖 Designing **Robotics & Mechatronics** — closed-loop motor/encoder control, autonomous field mechanisms, and embedded sensor systems.
 - 🔭 Building **Smart Aphid Monitoring** — automated field trap hardware, Raspberry Pi 5 + Camera Module 3 vision pipelines, and real-time customer dashboards.
 - 🧠 Passionate about **Computer Vision (OpenCV / YOLO / ONNX)**, **Embedded Linux**, and **Full-Stack Web Apps**.
 - ⚡ Always experimenting with hardware-software closed-loop automation.
@@ -24,6 +25,9 @@
 
 **Vision, Edge & Hardware**
 <p>
+  <img src="https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
   <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberry-pi&logoColor=white" />
