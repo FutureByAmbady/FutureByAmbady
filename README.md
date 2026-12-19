@@ -13,15 +13,15 @@
 
 ---
 
-### 🚀 About Me
-- 🤖 Designing **Robotics & Mechatronics** — closed-loop motor/encoder control, autonomous field mechanisms, and embedded sensor systems.
-- 🔭 Building **Smart Aphid Monitoring** — automated field trap hardware, Raspberry Pi 5 + Camera Module 3 vision pipelines, and real-time customer dashboards.
-- 🧠 Passionate about **Computer Vision (OpenCV / YOLO / ONNX)**, **Embedded Linux**, and **Full-Stack Web Apps**.
-- ⚡ Always experimenting with hardware-software closed-loop automation.
+### About Me
+- Designing **Robotics & Mechatronics** — closed-loop motor/encoder control, autonomous field mechanisms, and embedded sensor systems.
+- Building **Smart Aphid Monitoring** — automated field trap hardware, Raspberry Pi 5 + Camera Module 3 vision pipelines, and real-time customer dashboards.
+- Passionate about **Computer Vision (OpenCV / YOLO / ONNX)**, **Embedded Linux**, and **Full-Stack Web Apps**.
+- Always experimenting with hardware-software closed-loop automation.
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Vision, Edge & Hardware**
 <p>
@@ -45,7 +45,7 @@
 
 ---
 
-### 📊 GitHub Analytics
+### GitHub Analytics
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=FutureByAmbady&theme=tokyonight&hide_border=true" />
