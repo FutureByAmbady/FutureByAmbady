@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:17583a,100:226a48&height=150&section=header&text=Ambady%20S&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Robotics%20%7C%20Embedded%20AI%20%7C%20Computer%20Vision&descAlignY=60&descSize=16" width="100%" />
+  <img src="./banner.jpg" alt="FutureByAmbady Banner" width="100%" />
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2EA043&center=true&vCenter=true&width=560&lines=Building+Robotics%2C+Agri-Tech+%26+Edge+AI+Systems;Raspberry+Pi+%2B+OpenCV+%2B+Motor+Control+%2B+FastAPI;Turning+Autonomous+Hardware+into+Live+Dashboards" alt="Typing SVG" />
